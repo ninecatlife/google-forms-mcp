@@ -1,14 +1,27 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "co.formgpt/formgpt",
+  "name": "io.github.ninecatlife/google-forms-mcp",
   "title": "FormGPT",
   "description": "Create Google Forms, add questions and read responses from any AI app. Hosted, Google sign-in.",
   "version": "0.1.0",
   "websiteUrl": "https://formgpt.co/google-form-mcp",
   "icons": [
-    { "src": "https://formgpt.co/static/images/logo.png", "mimeType": "image/png", "sizes": ["192x192"] }
+    {
+      "src": "https://formgpt.co/static/images/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
   ],
   "remotes": [
-    { "type": "streamable-http", "url": "https://formgpt.co/mcp" }
-  ]
+    {
+      "type": "streamable-http",
+      "url": "https://formgpt.co/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/ninecatlife/google-forms-mcp",
+    "source": "github"
+  }
 }
